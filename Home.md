@@ -9,3 +9,4 @@
 - [HTML](https://github.com/OlDeHaund/testoRepo/wiki/HTML)
 - [Statistika](https://github.com/OlDeHaund/testoRepo/wiki/_new)
 - [Turvalisus](https://github.com/OlDeHaund/testoRepo/wiki/_new)
+- [Link pdf GitHub'i failile](https://github.com/OlDeHaund/testoRepo/)
